@@ -1,6 +1,6 @@
 # Welcome
 
-Here we will create guides to get you started contributing to CodeEdit.
+Here we will create guides to get you started contributing to AuroraEditor.
 
 ![AuroraEditor Banner](https://user-images.githubusercontent.com/806104/163101427-4787970f-c78b-4a98-a29b-1ef26b62fd40.png)
 
