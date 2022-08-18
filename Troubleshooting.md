@@ -14,7 +14,7 @@ Please try the following steps in sequential order:
 7. Restart Xcode.
 8. Restart your Mac.
 
-If none of the above mentioned steps work please have a chat with us in the `help` channel on our [Discord Server](https://discord.gg/vsu37gqGrK).
+If none of the above mentioned steps work please have a chat with us in the `help` channel on our [Discord Server](https://discord.gg/5aecJ4rq9D).
 
 ------
 

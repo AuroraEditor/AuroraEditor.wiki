@@ -1,9 +1,9 @@
 # Getting Started
 
-Welcome to our guide to getting started on contributing to AuroraEditor. This guide will help you understand the basic structure of the app and where to begin with. If you get stuck somewhere please have a look at the [troubleshooting](./Troubleshooting) section or join the discussion on our [Discord Server](https://discord.gg/vChUXVf9Em).
+Welcome to our guide to getting started on contributing to AuroraEditor. This guide will help you understand the basic structure of the app and where to begin with. If you get stuck somewhere please have a look at the [troubleshooting](./Troubleshooting) section or join the discussion on our [Discord Server](https://discord.gg/5aecJ4rq9D).
 
 > ⚠️ If you're just starting out with **Swift** we highly recommend checking out [**100 Days of Swift**](https://www.hackingwithswift.com/100) and [**100 Days of SwiftUI**](https://www.hackingwithswift.com/100/swiftui) by [Paul Hudson](https://twitter.com/twostraws) to get a basic understanding of mastering Swift and the SwiftUI framework!
-> Also check out our `#swift-beginners` channel on our [Discord Server](https://discord.gg/Mp5pfU6bcD)
+> Also check out our `#swift-beginners` channel on our [Discord Server](https://discord.gg/5aecJ4rq9D)
 
 ## Fork and Clone
 

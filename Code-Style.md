@@ -142,7 +142,7 @@ Same goes for `// swiftlint:disable` comments.
 
 ### External Dependencies
 
-We only use a handful of external libraries. Don't add external dependencies without prior discussion in issues or on [Discord](https://discord.gg/vChUXVf9Em).
+We only use a handful of external libraries. Don't add external dependencies without prior discussion in issues or on [Discord](https://discord.gg/5aecJ4rq9D).
 
 This is because we want to keep our dependencies as slim as possible. In certain cases it might make sense to use an external library though.
 
