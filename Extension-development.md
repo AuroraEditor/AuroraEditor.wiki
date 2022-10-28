@@ -17,7 +17,7 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
         if let file = parameters["file"] as? String,
            let contents = parameters["contents"] as? Data {
             // Do something
-         }
+        }
      }
 
      return true
@@ -43,7 +43,7 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
            let file = parameters["file"] as? String,
            let contents = parameters["contents"] as? Data {
             // Do something
-         }
+        }
      }
 
      return true
@@ -65,7 +65,7 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
     if action == "didSave" {
         if let file = parameters["file"] as? String {
             // Do something
-         }
+        }
      }
 
      return true
@@ -88,7 +88,7 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
     if action == "didMoveCaret" {
         if let row = parameters["row"] as? Int {
             // Do something
-         }
+        }
      }
 
      return true
@@ -110,7 +110,7 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
     if action == "didActivateTab" {
         if let file = parameters["file"] as? String {
             // Do something
-         }
+        }
      }
 
      return true
@@ -132,7 +132,7 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
     if action == "didDeactivateTab" {
         if let file = parameters["file"] as? String {
             // Do something
-         }
+        }
      }
 
      return true
@@ -154,7 +154,7 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
     if action == "didToggleNavigatorPane" {
         if let visible = parameters["visible"] as? Bool {
             // Do something
-         }
+        }
      }
 
      return true
@@ -176,7 +176,7 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
     if action == "didToggleInspectorPane" {
         if let visible = parameters["visible"] as? Bool {
             // Do something
-         }
+        }
      }
 
      return true
@@ -196,11 +196,10 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
 ```swift
 public func respond(action: String, parameters: [String: Any]) -> Bool {
     if action == "noop" {
-            // Do something
+        // Do something
      }
 
      return true
 }
 ```
-
 
