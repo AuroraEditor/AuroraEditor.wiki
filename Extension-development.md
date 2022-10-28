@@ -24,6 +24,8 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
 }
 ```
 
+---
+
 ### didOpen
 > Did open file in workspace<br/>
 > 
