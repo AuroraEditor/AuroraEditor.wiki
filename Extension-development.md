@@ -18,9 +18,9 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
            let contents = parameters["contents"] as? Data {
             // Do something
         }
-     }
+    }
 
-     return true
+    return true
 }
 ```
 
@@ -44,9 +44,9 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
            let contents = parameters["contents"] as? Data {
             // Do something
         }
-     }
+    }
 
-     return true
+    return true
 }
 ```
 
@@ -66,9 +66,9 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
         if let file = parameters["file"] as? String {
             // Do something
         }
-     }
+    }
 
-     return true
+    return true
 }
 ```
 
@@ -89,9 +89,9 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
         if let row = parameters["row"] as? Int {
             // Do something
         }
-     }
+    }
 
-     return true
+    return true
 }
 ```
 
@@ -111,9 +111,9 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
         if let file = parameters["file"] as? String {
             // Do something
         }
-     }
+    }
 
-     return true
+    return true
 }
 ```
 
@@ -133,9 +133,9 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
         if let file = parameters["file"] as? String {
             // Do something
         }
-     }
+    }
 
-     return true
+    return true
 }
 ```
 
@@ -155,9 +155,9 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
         if let visible = parameters["visible"] as? Bool {
             // Do something
         }
-     }
+    }
 
-     return true
+    return true
 }
 ```
 
@@ -177,9 +177,9 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
         if let visible = parameters["visible"] as? Bool {
             // Do something
         }
-     }
+    }
 
-     return true
+    return true
 }
 ```
 
@@ -190,16 +190,13 @@ public func respond(action: String, parameters: [String: Any]) -> Bool {
 > It is used, and as the name suggests, to do nothing<br/>
 > 
 
-**Parameters**
-
 **Example Implementation:**
 ```swift
 public func respond(action: String, parameters: [String: Any]) -> Bool {
     if action == "noop" {
         // Do something
-     }
+    }
 
-     return true
+    return true
 }
 ```
-
