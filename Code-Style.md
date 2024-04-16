@@ -12,15 +12,15 @@ But when working in a team it is important we have a consistent style throughout
 `Aurora Editor` is entirely written using `Swift`. We decided to choose `SwiftUI` for most parts of the app where it makes sense.  
 Though some parts require the implementation of `AppKit` code due to mostly customizability and performance reasons.
 
->We currently are targeting `macOS 12` since it enables us to use many crucial new `SwiftUI` libraries.  
-But we don't see this as a problem since once we reach the final release stage `macOS 13` will most likely be out already.  
-Further most developers tend to keep their machines on the latest firmware version anyways - if not even firmware in beta stage.
+> We currently are targeting `macOS 12` since it enables us to use many crucial new `SwiftUI` libraries.  
+> But we don't see this as a problem since once we reach the final release stage `macOS 13` will most likely be out already.  
+> Further most developers tend to keep their machines on the latest firmware version anyways - if not even firmware in beta stage.
 
 ------
 
 ## Basics
 
-We use the standard code style used in the [Swift Language Guide](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html).  
+We use the standard code style used in the [Swift Language Guide](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html).    
 If you're not familiar please have a read!
 
 ------
@@ -118,23 +118,22 @@ In a `struct` create a designated `init` and set the `private` properties there.
 
 ### Attributes
 
-Placement of `attributes` is followed by the default behavior of SwiftLint. See [here](https://realm.github.io/SwiftLint/attributes.html). Be mind full to create whitespaces when a variable has an `attribute` placed above it.
-
+Placement of `attributes` is followed 
 ```swift
 /* Valid example */
-@Binding var number2: Int = 5
-@State private var number1: Int = 4
+@Binding
+var number2: Int = 5
+
+@State
+private var number1: Int = 4
 
 @Environment(\.color)
 private var color
 
 /* Invalid example */
-@State
-private var number: Int = 4
-@Binding
-var number2: Int = 5
+@State private var number: Int = 4
+@Binding var number2: Int = 5
 @Environment(\.color) private var color
-
 ```
 
 ------
