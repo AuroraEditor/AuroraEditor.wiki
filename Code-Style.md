@@ -1,24 +1,35 @@
 # Code Style
 
-Every programmer has their own preference on what coding style to use. But when working in a team it is important we have a consistent style throughout our codebase.
+Every programmer has their own preference on what coding style to use.  
+But when working in a team it is important we have a consistent style throughout our codebase.
 
 > See the [SwiftLint](#swiftlint) section to see how we test the coding style in our project.
 
+------
+
 ## Swift
 
-`CodeEdit` is entirely written using `Swift`. We decided to choose `SwiftUI` for most parts of the app where it makes sense. Though some parts require the implementation of `AppKit` code due to mostly customizability and performance reasons.
+`Aurora Editor` is entirely written using `Swift`. We decided to choose `SwiftUI` for most parts of the app where it makes sense.  
+Though some parts require the implementation of `AppKit` code due to mostly customizability and performance reasons.
 
->We currently are targeting `macOS 12` since it enables us to use many crucial new `SwiftUI` libraries. But we don't see this as a problem since once we reach the final release stage `macOS 13` will most likely be out already. Further most developers tend to keep their machines on the latest firmware version anyways - if not even firmware in beta stage.
+>We currently are targeting `macOS 12` since it enables us to use many crucial new `SwiftUI` libraries.  
+But we don't see this as a problem since once we reach the final release stage `macOS 13` will most likely be out already.  
+Further most developers tend to keep their machines on the latest firmware version anyways - if not even firmware in beta stage.
 
 ------
 
 ## Basics
 
-We use the standard code style used in the [Swift Language Guide](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html). If you're not familiar please have a read!
+We use the standard code style used in the [Swift Language Guide](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html).  
+If you're not familiar please have a read!
+
+------
 
 ### Spaces/Tabs
 
-In CodeEdit we decided to use `Spaces` instead of `Tabs`. A `\t` will be translated into `4` spaces. This is setup in our projects settings and must not be changed.
+In Aurora Editor we decided to use `Spaces` instead of `Tabs`.  
+A `\t` will be translated into `4` spaces.  
+This is setup in our projects settings and must not be changed.
 
 ------
 
@@ -87,17 +98,69 @@ var someProperty: String {
 
 ### Access Control
 
-Properties in a `class` or `struct` should be considered `private` unless they need to be either `internal` or `public`.
+Functions and properties in a `class` or `struct` should be considered `private` unless they need to be either `internal` or `public`.
+
+When an `entity` (Which can be a `property`, `struct`, `class` or `func`) should be `internal`, do not explicitly mark it, in Swift every `entity` is implicitly `internal`.
+
+```swift
+/* Don't use this */
+internal struct Hello {}
+
+/* Use this instead */
+struct Hello {}
+```
+
+When working on the main codebase, do not mark any `entity` as public. Aurora Editor should not and cannot be used as library.
 
 In a `struct` create a designated `init` and set the `private` properties there.
 
 ------
 
-### Naming Conventions
+### Attributes
 
-Naming your properties and functions/methods appropriately is very important so people understand what they are doing.
+Placement of `attributes` is followed by the default behavior of SwiftLint. See [here](https://realm.github.io/SwiftLint/attributes.html). Be mind full to create whitespaces when a variable has an `attribute` placed above it.
 
-Instead of `var n: Int = 4` use `var number: Int = 4`.
+```swift
+/* Valid example */
+@Binding var number2: Int = 5
+@State private var number1: Int = 4
+
+@Environment(\.color)
+private var color
+
+/* Invalid example */
+@State
+private var number: Int = 4
+@Binding
+var number2: Int = 5
+@Environment(\.color) private var color
+
+```
+
+------
+
+### Parameter Alignment
+
+When breaking up your parameters of functions/methods or type initializers into multiple lines we recommend to also put the first parameter on a new line as well.  
+This enhances readability and structure. This also applies to multiline array initializations.
+
+```swift
+/* Don't use this */
+func aVeryLongFunctionName(_ with: String, 
+                           multiple: Int, 
+                           parameters: [String]) -> Bool {
+    // function body
+}
+
+/* Use this instead */
+func aVeryLongFunctionName(
+    _ with: String, 
+    multiple: Int, 
+    parameters: [String]
+) -> Bool {
+    // function body
+}
+```
 
 ------
 
@@ -123,12 +186,6 @@ Before submitting a pull request, make sure your code is well documented.
 * Add `Swift` documentation to all public `struct`, `class`, `enum`, `var/let` and `func` declarations.
 
 > To add documentation blocks `⌘ + click` on the name of the desired type and select `Add Documentation`.
-
-------
-
-### Use Modules
-
-When implementing a new feature please create a new standalone module in `CodeEditModules`. See [Project Structure](./Getting-Started#project-structure) for more information.
 
 ------
 
@@ -182,31 +239,15 @@ All you have to do is installing it using [Homebrew](http://brew.sh/):
 brew install swiftlint
 ```
 
+------
+
 ### Configuration
 
-We basically use the standard configuration with a handful of changes. Our current configuration looks like this:
-
-```yaml
-disabled_rules:
-  - todo
-  - trailing_comma
-  - nesting
-
-type_name:
-  excluded:
-    - ID
-
-identifier_name:
-  excluded:
-    - id
-    - vc
-
-opt_in_rules:
-  - empty_count
-  - contains_over_first_not_nil
-```
+We basically use the standard configuration with a handful of changes.
 
 > Note that we're using `--strict` mode both locally in the project as well as in our `CI` environment which runs our tests on submission of pull requests.
+
+------
 
 ### Recommendation
 
