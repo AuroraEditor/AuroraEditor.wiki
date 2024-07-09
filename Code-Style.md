@@ -33,6 +33,14 @@ This is setup in our projects settings and must not be changed.
 
 ------
 
+### Don't create protocols for everything
+
+Protocols are valuable when consistently applied; however, if only one class utilizes a protocol, it becomes irrelevant.
+
+https://swiftunwrap.com/article/you-dont-need-protocols/
+
+------
+
 ### `var` vs. `let`
 
 We encourage you to use `let foo = ...` over `var foo = ...` wherever possible.
